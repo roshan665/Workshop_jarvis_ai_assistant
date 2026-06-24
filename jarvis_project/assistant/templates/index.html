@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JARVIS - AI System</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+    <div class="container">
+        <!-- Left Panel -->
+        <div class="left-panel">
+            <div class="header-left">
+                <span class="stark-text">STARK INDUSTRIES</span>
+                <span class="system-text">SYSTEM v7.2.1</span>
+                <span class="date-text">16 JUN 24, 2026</span>
+            </div>
+
+            <div class="core-status">
+                <div class="core-circle"></div>
+                <span class="core-label">AI CORE</span>
+            </div>
+
+            <div class="audio-input">
+                <span class="audio-label">AUDIO INPUT</span>
+                <div class="audio-bars">
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                </div>
+            </div>
+
+            <div class="system-load">
+                <span class="system-label">SYSTEM LOAD</span>
+                <div class="load-bars">
+                    <div class="load-bar" style="width: 40%"></div>
+                    <div class="load-bar" style="width: 60%"></div>
+                    <div class="load-bar" style="width: 45%"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Center Panel -->
+        <div class="center-panel">
+            <div class="header-center">
+                <div class="header-top">
+                    <span class="stark-logo">STARK INDUSTRIES</span>
+                    <h1 class="jarvis-title">J.A.R.V.I.S</h1>
+                    <span class="status-right">STATUS: ONLINE</span>
+                </div>
+                <span class="subtitle">JUST A RATHER VERY INTELLIGENT SYSTEM</span>
+            </div>
+
+            <div class="chat-area" id="chat-box">
+                <div class="message jarvis-msg">
+                    <span class="msg-prefix">●</span>
+                    <span class="msg-text">JARVIS // Good day, Sir. All systems are online and fully operational. How may I assist you?</span>
+                </div>
+            </div>
+
+            <div class="input-section">
+                <div class="input-label">INPUT // Enter command or speak...</div>
+                <div class="input-area">
+                    <input type="text" id="user-input" placeholder="INPUT // Enter command or speak..." class="text-input">
+                    <button id="voice-btn" class="voice-btn" title="Voice Input">
+                        <span class="mic-icon">🎤</span>
+                    </button>
+                    <button id="send-btn" class="send-btn">SEND</button>
+                    <button id="clr-btn" class="clear-btn">CLR</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Panel -->
+        <div class="right-panel">
+            <div class="header-right">
+                <span class="stark-text">STATUS: ONLINE</span>
+                <span class="system-text">REPORT: ACTIVE</span>
+                <span class="time-display" id="time-display">10:45:25</span>
+            </div>
+
+            <div class="error-array">
+                <span class="panel-label">ERROR ARRAY</span>
+                <div class="error-list">
+                    <div class="error-item">[10.61] MIC activated</div>
+                    <div class="error-item">[10.13] MIC activated</div>
+                    <div class="error-item">[10.61] MIC activated</div>
+                    <div class="error-item">[10.62] MIC activated</div>
+                    <div class="error-item">[10.62] RFID activated</div>
+                    <div class="error-item">[10.12] RFID energized</div>
+                    <div class="error-item">[10.11] JWS: what is your name</div>
+                    <div class="error-item">[10.12] JWS: hi</div>
+                    <div class="error-item">[10.12] Iron @1 connected</div>
+                    <div class="error-item">[10.16] Master was loaded</div>
+                    <div class="error-item">[10.16] JARVIS online</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    {% csrf_token %}
+    <script src="{% static 'script.js' %}"></script>
+</body>
+</html>
